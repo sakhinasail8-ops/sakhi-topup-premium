@@ -1,0 +1,1 @@
+Aplikasi Ruang Chat: backend Node.js index.js pada PORT, database SQLite chat.sqlite menyimpan akun, sesi, pesan; API /api/register, /api/login, /api/users, /api/messages. Proyek Expo Android di aplikasi/, server HTTPS sakhi-store.kiospanel.my.id. Chat pribadi polling, login username dan password. Pesan bukan end-to-end encrypted. GitHub diperlukan untuk build APK.

@@ -1,0 +1,8 @@
+{
+  "name": "private-chat-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": ">=26" },
+  "scripts": { "start": "node index.js" }
+}
